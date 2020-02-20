@@ -9,7 +9,7 @@ Weapons can be either **Melee** (requiring the attacker to be close to the targe
   * Light (d4)—Simple Knife, Bloodcord, Short Bow
   * Standard (d6)—Photon Saber, Sharpened Bar, Commiphorus
   * Heavy (d8)—Makeshift Club, Snatcher's Claw
-  * Ultra-heavy (d10)—
+  * Ultra-heavy (d10)—Snatcher's Arm
   * Some bosses have a special class that uses d12
 * **Damage Source**
   * Physical sources being Standard, Slash, and Strike
@@ -17,7 +17,7 @@ Weapons can be either **Melee** (requiring the attacker to be close to the targe
 At any given time, a player can hold up to 5 items
 
 # Attire
-
+Can be equipped to your Head or Body.  Provides stat bonuses but also can be used as a disguise, or a way of relating to the inhabitants of the world.  Attire is the primary way to influence your Traits.
 
 # Items
 A player can hold up to 8 unique items at a given time.  They are broken up into many categories which each serve a specific purpose:
