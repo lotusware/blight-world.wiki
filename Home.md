@@ -8,7 +8,7 @@ Starting a Character | Completing the GITSET | Status Screens | What You Can Do
 ## Equipment & Items
 Equipment | Weapons | Attire | Items
 
-## The World and Inhabitants
+## The World & Inhabitants
 World Information | Locations Overview | NPCs | Merchants & Masters | Enemies | Lore
 
 ## Guides &  Help
