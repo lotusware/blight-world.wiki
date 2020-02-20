@@ -1,1 +1,1 @@
-[GENERAL](https://github.com/lotusware/blight-world/wiki)  |  CHARACTERS  |  [EQUIPMENT](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)|  WORLD  |  GUIDES
+[ GENERAL ](https://github.com/lotusware/blight-world/wiki)  |  CHARACTERS  |  [ EQUIPMENT ](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)|  WORLD  |  GUIDES
