@@ -14,12 +14,10 @@ World Information | Locations Overview | NPCs | Merchants and Masters | Enemies 
 ## Guides and Help
 New Player Help | Walkthroughs | Progression Routes
 
-# GENERAL INFO
-_General Information for Blightworld is listed on this category page.  To find out aspects and information on the game please use the links below._
-
-
 ***
 
+# GENERAL INFO
+_General Information for Blightworld is listed on this category page.  To find out aspects and information on the game please use the links below._
 
 ### About Blightworld
 * Announced in August, 2019 and in closed beta as of January 2020
