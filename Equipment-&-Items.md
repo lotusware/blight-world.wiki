@@ -1,1 +1,4 @@
-asd
+# Equipment
+# Weapons
+# Attire
+# Items
