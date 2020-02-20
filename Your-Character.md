@@ -1,4 +1,4 @@
-Character Information for Blightworld is listed on this category page. Please see the links below to find out more about the how to create a character, the elements on the app, as well as gameplay mechanics.
+_Character Information for **Blightworld** is listed on this category page. Please see the links below to find out more about the how to create a character, the elements on the app, as well as gameplay mechanics._
 
 # Starting a Character
 There are no classes, or rolling required in creating a character.  Instead, each player is asked a series of questions and along with the provided backstory, your answers impact stats and starting equipment.  
@@ -27,6 +27,20 @@ The final three questions regarding HEART, SOUL, and MIND further impact the set
 
 # MAG Screens
 The **MAG** (Management Assist Gear) is a web-based app that helps track everything that you would want to know about your player character.  
+
 ### Attributes
-Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightworld**.  The 
+Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightworld**.  The Attributes are largely unused as they are but are what influences Traits and—along with Equipment—impact Combat numbers.
+
 # How to Play
+This will outline the basic mechanics for the game and can be used as a quick-reference guide.  Although not a comprehensive rules guide (most of the rules are programmed into the game engine) it does explain how to interact with the game world as a player.
+
+### Performing Checks
+What you attempt to interact with the game world, for good or for bad, you perform a check.  By performing a check, you call upon one of your **8 Traits**—**Endurance**, **Resist**, **Acuity**, **Wilderness**, **Engineering**, **Intuition**, **Perception**, or **Persuasion**—and perform a d100 roll.  If you roll higher than the Stat listed under d100, the attempt is considered a fail.  You are aiming for a number as close to 0 as possible, but anything equal or less than the three Stats would correspond to a **Success** (in white), **Difficult Success** (in yellow), or **Impossible Success** (in red).
+
+### Knack
+Your **Knack** is a **Stat** that you can apply to a **Check** the second attempt onward.  At the cost of 1 additional **Action Point**, you gain a **Bonus** equal to the value of your **Knack**.  This may not seem like much on some **Traits** you are proficient in, but can actually double your chances at succeeding in some of your worst **Checks**.
+
+### Performing Checks as a Team vs Individually
+Any **Check** can be performed together as a group, or solo.  The benefit of the team is that it would improve the overall chance of success, but comes at the cost of using more **Action Points** as a whole, or additional **Failures** being added to the event.
+
+For example, everyone contributing to a **Persuasion Check** might mean you an convince an friendly **Merchant** to lower their prices, a vengeful **Merchant** might close up shop—or possibly attack—if even one of the group fails.  It all depends on if **Failures** are being tracked, and if so, what type of **Failures**—which is information not known to the players.
