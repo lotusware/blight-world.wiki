@@ -17,12 +17,12 @@ New Player Help • Walkthroughs • Progression Routes
 ***
 
 # GENERAL INFO
-_General Information for Blightworld is listed on this category page.  To find out aspects and information on the game please use the links below._
+_General Information for **Blightworld** is listed on this category page.  To find out aspects and information on the game please use the links above._
 
 ### About Blightworld
-* Announced in August, 2019 and in closed beta as of January 2020
-* Developed by [LOTUSWARE](http://www.lotusware.net/), **Blightworld** is a side-story that takes place in the world of ERAFLUX.  It features elements of both tabletop, pen-and-paper RPGs built upon a robust video game engine to allow for a more complicated and detailed open world.
-* The plot revolves around a strange, isolated planet that the player characters crash land on after being sent out on a mysterious mission.  Making their objective difficult is the constant fear that they may be stranded as nightmarish creatures and untrustworthy denizens are around every turn.
+* Announced in August, 2019 and in closed beta as of March 2020
+* Developed by [LOTUSWARE](http://www.lotusware.net/), **Blightworld** is a side-story that takes place in the world of [ERAFLUX](https://tapas.io/series/ERAFLUX).  It features elements of both tabletop, pen-and-paper RPGs built upon a robust video game engine to allow for a more complicated and detailed open world.
+* The plot revolves around a strange, isolated planet that the player characters crash land on after being sent out on a mysterious mission.  Adding to the struggle is the constant fear that they may be stranded as nightmarish creatures and untrustworthy denizens are around every turn.
 
 ### General Concepts
 * The world of **ERAFLUX** draws inspiration from [Phantasy Star](https://en.wikipedia.org/wiki/Phantasy_Star) and Star Wars
