@@ -17,6 +17,10 @@ New Player Help | Walkthroughs | Progression Routes
 # GENERAL INFO
 _General Information for Blightworld is listed on this category page.  To find out aspects and information on the game please use the links below._
 
+
+***
+
+
 ### About Blightworld
 * Announced in August, 2019 and in closed beta as of January 2020
 * Developed by LOTUSWARE, Blightworld is a side-story that takes place in the world of ERAFLUX.  It features elements of both tabletop, pen-and-paper RPGs built upon a robust video game engine to allow for a more complicated and detailed open world.
