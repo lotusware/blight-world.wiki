@@ -10,6 +10,7 @@ _The official Blightworld Wiki has the latest and most complete information on e
 
 ## Guides and Help
 
+# General Info
 _General Information for Blightworld is listed on this category page.  To find out aspects and information on the game please use the links below._
 
 ### About Blightworld
