@@ -31,6 +31,13 @@ The **MAG** (Management Assist Gear) is a web-based app that helps track everyth
 ### Attributes
 Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightworld**.  The Attributes are largely unused as they are but are what influences Traits and—along with Equipment—impact Combat numbers.
 
+* **Fortitude**—the character's hardiness and stability.  Improves Endurance, Hit Points, Flux Points, Resist, and Accuracy
+* **Finesse**—how refined and adaptable the character is.  Improves Dodge, Persuasion, Agility, Acuity, and Perception
+* **Strength**—the forcefulness and structure of a character.  Improves Melee attacks, Hit Points, Engineering, Persuasion, and Wilderness
+* **Skill**—a character's nimbleness and dexterity. Improves Accuracy, Agility, Knack, and Persuasion
+* **Intelligence**—a measure of smarts and know-how.  Improves support items, Flux Points, Acuity, Engineering, and Knack
+* **Insight**—better grasp of the unknown and instinct. Improves Flux scaling, Resist, Intuition, Perception, and Wilderness
+
 # How to Play
 This will outline the basic mechanics for the game and can be used as a quick-reference guide.  Although not a comprehensive rules guide (most of the rules are programmed into the game engine) it does explain how to interact with the game world as a player.
 
