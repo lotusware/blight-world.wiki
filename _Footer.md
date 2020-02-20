@@ -1,4 +1,4 @@
-[GENERAL](https://github.com/lotusware/blight-world/wiki) | 
+[HOME](https://github.com/lotusware/blight-world/wiki) | 
 [CHARACTER](https://github.com/lotusware/blight-world/wiki/Your-Character) | 
 [EQUIPMENT](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)| 
 [WORLD](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants) | 
