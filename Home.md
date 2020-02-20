@@ -14,6 +14,8 @@ World Information • Locations Overview • NPCs • Merchants & Masters • En
 ## Guides &  Help
 New Player Help • Walkthroughs • Progression Routes
 
+## Media
+Artwork • Music • Screenshots 
 ***
 
 # GENERAL INFO
@@ -25,6 +27,6 @@ _General Information for **Blightworld** is listed on this category page.  To fi
 * The plot revolves around a strange, isolated planet that the player characters crash land on after being sent out on a mysterious mission.  Adding to the struggle is the constant fear that they may be stranded as nightmarish creatures and untrustworthy denizens are around every turn.
 
 ### General Concepts
-* The world of **ERAFLUX** draws inspiration from [Phantasy Star](https://en.wikipedia.org/wiki/Phantasy_Star) and Star Wars
-* In addition, **Blightworld** is influenced by [Dark Souls](https://en.wikipedia.org/wiki/Dark_Souls), [Alien](https://en.wikipedia.org/wiki/Alien_(film))
+* The world of **ERAFLUX** draws inspiration from [Phantasy Star](https://en.wikipedia.org/wiki/Phantasy_Star) and [Star Wars](https://en.wikipedia.org/wiki/Star_Wars)
+* In addition, **Blightworld** is influenced by [Dark Souls](https://en.wikipedia.org/wiki/Dark_Souls) and [Alien](https://en.wikipedia.org/wiki/Alien_(film))
 * The player has little direct choice over their character's stats.  Instead, "rolling a character" is done by a series of psychological questions that push the player's core stats along sliding scales
