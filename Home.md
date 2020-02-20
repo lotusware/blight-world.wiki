@@ -1,4 +1,4 @@
-### Welcome PEACEKEEPER! 
+### Welcome PEACEKEEPER_!_ 
 
 _The official Blightworld Wiki has the latest and most complete information on equipment, items, locations, secrets, characters, quests, and maps. Find out what you nee to know about the game by clicking on the links below._
 
@@ -25,6 +25,6 @@ _General Information for Blightworld is listed on this category page.  To find o
 * The plot revolves around a strange, isolated planet that the player characters crash land on after being sent out on a mysterious mission.  Making their objective difficult is the constant fear that they may be stranded as nightmarish creatures and untrustworthy denizens are around every turn.
 
 ### General Concepts
-* The world of ERAFLUX draws inspiration from Phantasy Star franchise of games and Star Wars films
-* Blightworld is influenced by Dark Souls, ALIEN, and Majora's Mask
+* The world of **ERAFLUX** draws inspiration from [Phantasy Star](https://en.wikipedia.org/wiki/Phantasy_Star) and Star Wars
+* In addition, **Blightworld** is influenced by [Dark Souls](https://en.wikipedia.org/wiki/Dark_Souls), [Alien](https://en.wikipedia.org/wiki/Alien_(film))
 * The player has little direct choice over their character's stats.  Instead, "rolling a character" is done by a series of psychological questions that push the player's core stats along sliding scales
