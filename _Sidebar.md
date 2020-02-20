@@ -1,4 +1,4 @@
-HOME
+General Information
 
 Your Character
 * Starting a Character
@@ -6,21 +6,21 @@ Your Character
 * Status Screens
 * What You Can Do
 
-Equipment and Items
+Equipment & Items
 * Equipment
 * Weapons
 * Attire
 * Items
 
-The World and Inhabitants
+The World & Inhabitants
 * World Information
 * Locations Overview
 * NPCs
-* Merchants and Masters
+* Merchants & Masters
 * Enemies
 * Lore
 
-Guides and Help
+Guides & Help
 * New Player Help
 * Walkthroughs
 * Progression Routes
