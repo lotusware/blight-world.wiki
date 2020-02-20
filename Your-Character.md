@@ -38,8 +38,8 @@ Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightwo
 * **Intelligence**—a measure of smarts and know-how.  Improves support items, Flux Points, Acuity, Engineering, and Knack
 * **Insight**—better grasp of the unknown and instinct. Improves Flux scaling, Resist, Intuition, Perception, and Wilderness
 
-### TRAITS
-* Knack—although not a primary Trait, it can grant a bonus to all other Traits.  If at first you don't succeed...
+### Traits
+* _Knack—although not a primary Trait, it can grant a bonus to all other Traits.  If at first you don't succeed..._
 * Endurance—withstand weariness and will result in less severe ailments.  Can also be used in checks in feats of drawn-out strength.
 * Resist—Prevent attempted persuasions and stop the horrors of the mind.  Used in checks where otherworldly influence may be at play.
 * Acuity—Keenness with electronics and ability to grasp complexities.  If something needs to be fine-tuned, or attention to detail is critical.
@@ -49,6 +49,10 @@ Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightwo
 * Perception—Seeing or hearing the unknown and likelihood of successful searches.  Used in checks where it may not be immediately obvious what you're looking for.
 * Persuasion—Convincing others your way is best and quality of information gained.  For Checks where things are not going as planned in a conversation or possibly to used to gain unlikely allies.
 
+### Combat
+* Accuracy—How likely your ranged attack will hit your target in ideal range, with the yellow Stat being chance to hit when your target is out of range, or otherwise obstructed.  Accuracy comes into play in for Melee attacks but only in specific situations.
+* Agility—How quickly and frequently you can act in combat.
+* Dodge—Likelihood of being able to avoid an attack.  In the event something can't be dodged, an Endurance Check may come into play.
 
 # How to Play
 This will outline the basic mechanics for the game and can be used as a quick-reference guide.  Although not a comprehensive rules guide (most of the rules are programmed into the game engine) it does explain how to interact with the game world as a player.
