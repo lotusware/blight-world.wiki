@@ -6,17 +6,22 @@ General information on **Equipment** and **Items** in Blightworld is listed belo
 # Weapons
 Weapons can be either **Melee** (requiring the attacker to be close to the target) or **Ranged** (being within sight), and are further divided into several additional categories:
 * **Weight Class**
-  * Light(d4)
-  * Standard (d6)
-  * Heavy (d8)
-  * Ultra-heavy (d10)
+  * Light (d4)—Simple Knife, Bloodcord, Short Bow
+  * Standard (d6)—Photon Saber, Sharpened Bar, Commiphorus
+  * Heavy (d8)—Makeshift Club, Snatcher's Claw
+  * Ultra-heavy (d10)—
   * Some bosses have a special class that uses d12
 * **Damage Source**
   * Physical sources being Standard, Slash, and Strike
-  * Blood
-  * Energy
-  * Flux
+  * Special sources being Blood, Energy, and Flux
+At any given time, a player can hold up to 5 items
 
 # Attire
 
+
 # Items
+A player can hold up to 8 unique items at a given time.  They are broken up into many categories which each serve a specific purpose:
+* Ammo—used for allow attacks with certain weapons.  There are some weapons that use material instead of ammo, but those are the exception—same goes for ammo that is used as material.
+* Consumable—used for a specific effect.  This can range from healing, to repairing, or as a buff to stats.
+* Material—can be exchanged, or given as currency, or used to upgrade other items.
+* Key Item—items associated with question progression or an achievement.  Difficult to get rid of and typically unique.
