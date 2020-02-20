@@ -5,16 +5,16 @@ _The official **Blightworld Wiki** has the latest and most complete information 
 ## [Your Character](https://github.com/lotusware/blight-world/wiki/Your-Character)
 Starting a Character • Status Screens • How to Play
 
-## Equipment & Items
+## [Equipment & Items](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)
 Equipment • Weapons • Attire • Items
 
-## The World & Inhabitants
+## [The World & Inhabitants](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants)
 World Information • Locations Overview • NPCs • Merchants & Masters • Enemies • Lore
 
-## Guides &  Help
+## [Guides &  Help](https://github.com/lotusware/blight-world/wiki/Guides-&-Help)
 New Player Help • Walkthroughs • Progression Routes
 
-## Media
+## [Media](https://github.com/lotusware/blight-world/wiki/Media)
 Artwork • Music • Screenshots 
 ***
 
