@@ -1,5 +1,5 @@
 HOME
-* Your Character
+Your Character
 * Starting a Character
 * Completing the GITSET
 * Status Screens
