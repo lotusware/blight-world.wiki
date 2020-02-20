@@ -38,6 +38,18 @@ Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightwo
 * **Intelligence**—a measure of smarts and know-how.  Improves support items, Flux Points, Acuity, Engineering, and Knack
 * **Insight**—better grasp of the unknown and instinct. Improves Flux scaling, Resist, Intuition, Perception, and Wilderness
 
+### TRAITS
+* Knack—although not a primary Trait, it can grant a bonus to all other Traits.  If at first you don't succeed...
+* Endurance—withstand weariness and will result in less severe ailments.  Can also be used in checks in feats of drawn-out strength.
+* Resist—Prevent attempted persuasions and stop the horrors of the mind.  Used in checks where otherworldly influence may be at play.
+* Acuity—Keenness with electronics and ability to grasp complexities.  If something needs to be fine-tuned, or attention to detail is critical.
+* Wilderness—Connection with nature and ability to survive.  Helps with Checks that deal with beasts, or when you need to make camp far from safety.
+* Engineering—Mechanical understanding and for repairing, crafting, or salvaging.  Also used in Checks where you need to come up with jury-rigged solution.
+* Intuition—Chances that gut feeling is right and the ability to see through lies.  Can be helpful with Checks for more information or when you go out on a limb for a solution.
+* Perception—Seeing or hearing the unknown and likelihood of successful searches.  Used in checks where it may not be immediately obvious what you're looking for.
+* Persuasion—Convincing others your way is best and quality of information gained.  For Checks where things are not going as planned in a conversation or possibly to used to gain unlikely allies.
+
+
 # How to Play
 This will outline the basic mechanics for the game and can be used as a quick-reference guide.  Although not a comprehensive rules guide (most of the rules are programmed into the game engine) it does explain how to interact with the game world as a player.
 
