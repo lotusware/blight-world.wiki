@@ -3,12 +3,16 @@
 _The official Blightworld Wiki has the latest and most complete information on equipment, items, locations, secrets, characters, quests, and maps. Find out what you nee to know about the game by clicking on the links below._
 
 ## Your Character
+Starting a Character | Completing the GITSET | Status Screens | What You Can Do
 
 ## Equipment and Items
+Equipment | Weapons | Attire | Items
 
 ## The World and Inhabitants
+World Information | Locations Overview | NPCs | Merchants and Masters | Enemies | Lore
 
 ## Guides and Help
+New Player Help | Walkthroughs | Progression Routes
 
 # GENERAL INFO
 _General Information for Blightworld is listed on this category page.  To find out aspects and information on the game please use the links below._
