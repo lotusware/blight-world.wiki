@@ -5,7 +5,12 @@ General information on **Equipment **and **Items **in Blightworld is listed belo
 
 # Weapons
 Weapons can be either **Melee** (requiring the attacker to be close to the target) or **Ranged** (being within sight), and are further divided into several additional categories:
-* **Weight Class**—Light(d4), Standard (d6), Heavy (d8) and Ultra-heavy (d10);
+* **Weight Class**
+  * Light(d4)
+  * Standard (d6)
+  * Heavy (d8)
+  * Ultra-heavy (d10)
+  * Some bosses have a special class that uses d12
 * **Damage Source**
   * Physical sources being Standard, Slash, and Strike
   * Blood
