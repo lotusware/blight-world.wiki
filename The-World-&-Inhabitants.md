@@ -102,7 +102,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ## Notable NPCs and Characters
 
-##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
 ***
 
@@ -120,7 +120,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ## Areas
 
-##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
 ***
 
@@ -138,7 +138,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ## Enemies
 
-##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
 ***
 
@@ -156,7 +156,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ## Various
 
-##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
 ***
 
@@ -174,7 +174,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ## Chronology
 
-##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
 ***
 
@@ -191,6 +191,6 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ## Endings
 
-##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
 ***
