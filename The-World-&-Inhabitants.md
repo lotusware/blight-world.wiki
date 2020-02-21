@@ -1,23 +1,19 @@
 _World Information for Blightworld is listed on this category page. Please see below to find out more about the World, its surroundings, its lore and its inhabitants including NPCs, enemies and bosses the player may encounter._
 
-***
-
-##### ⚠️ WARNING—Spoilers Ahead ⚠️ _You may want to stop reading if you haven't beaten the game yet._
-
-***
+**⚠️ Potential SPOILERS ahead ⚠️**
 
 # Locations Overview
-Locations in Blightworld are the places and areas you may visit during gameplay. You may visit the areas to find detailed walkthroughs, Items and Maps, as well as other information about Bosses and Enemies. For more information on Chalice Dungeons please see that page.
+**Locations** in Blightworld are the places and areas you may visit during gameplay. You may visit the areas to find detailed walkthroughs, Items and Maps, as well as other information about Bosses and Enemies.
 
 # NPCs
 
 # Merchants & Masters
-Merchants in Blightworld are special NPCs that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  Masters on the other hand can grant bonuses and skills, or allow alignment to different factions.
+**Merchants** in Blightworld are special NPCs that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  **Masters** on the other hand can grant bonuses and skills, or allow alignment to different factions.
 
 # Enemies
 
 # Lore
-Lore in Blightworld is up for interpretation by the community.  There are some facts and story elements relating to the game—provided by item descriptions or NPC dialogue outline or history available through other ERAFLUX media which is also listed here.  
+**Lore** in Blightworld is up for interpretation by the community.  There are some facts and story elements relating to the game either provided by item descriptions or NPC dialogue.  Additionally, history available through other ERAFLUX media is also listed here.  
 
 `JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
