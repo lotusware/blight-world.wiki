@@ -18,7 +18,6 @@ _World Information for Blightworld is listed on this category page. Please see b
 # Lore
 **Lore** in Blightworld is up for interpretation by the community.  There are some facts and story elements relating to the game either provided by item descriptions or NPC dialogue.  Additionally, history available through other ERAFLUX media is also listed here.  
 
-`JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
@@ -43,7 +42,7 @@ The first of the post-Catalyst studies of Flux are conducted by the Guardians, w
 
 The Galactic Autocratic Federacy is born, ruled over by a leader known as The Unarch.  There are still pockets of dangerous systems throughout the universe, and a great unknown waiting to be discovered.
 
-`JUMP TO : `
+
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
@@ -90,7 +89,6 @@ Starting off as branch of the Way of Light responsible for keeping their townshi
 A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed to Mind Rot, some had a moment of clarity communicated to them as the worms devoured their minds.  Those that survived, passed on the understanding.  They saw a twinkling in the sky and on the earth pointing towards a higher power somewhere deep and hidden.  Their snatchers go about hunting the unsuspecting travelers, or townsfolk, and force them to be hosts to worms.  Those that survive the process by either offered Irdust or by natural resilience either join their faith or are tossed to their pyres to re-purpose their Dust. 
 
 
-`JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
@@ -108,7 +106,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ***
 
-`JUMP TO : `
+
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
@@ -126,7 +124,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ***
 
-`JUMP TO : `
+
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
@@ -144,7 +142,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ***
 
-`JUMP TO : `
+
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
@@ -162,7 +160,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ***
 
-`JUMP TO : `
+
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
@@ -179,7 +177,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 ##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
 
 ***
-`JUMP TO : `
+
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
