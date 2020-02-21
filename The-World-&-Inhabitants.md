@@ -23,7 +23,7 @@ Lore in Blightworld is up for interpretation by the community.  There are some f
 
 ***
 
-### ‼️ WARNING—MASSIVE Spoilers Ahead ‼️
+### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️
 Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet.
 
 ***
