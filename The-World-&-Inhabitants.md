@@ -101,7 +101,13 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-test goes here
+### Officer Varrose
+The PEACEKEEPER Varrose was tasked by the Unarch to set up an outpost on Ermoor, a very distant planet very close in proximity to a gate to another world.  Due to the closeness of the gate, compounded by experimental research also being done on the system created a great catastrophe that engulfed the planet in Flux.  Varrose's body and mind became twisted, half in the Otherworld and half-rooted on what Ermoor had become.  
+
+Being no longer fastened to reality, his dream-like mind create a reality connected to both the Ermoor from his time and the Planet hundreds of years later, with both worlds mixing in-between.  Unknowingly trapped, his subconcious cries for help create visions of PEACEKEEPERS, which make up the player characters as they find themselves stranded as well in the nightmarish landscape of the now Otherworldly Varrose's creation.
+
+### The Players
+The players are PEACEKEEPERS created from the subconscious memories of Varrose.  Unaware they have been created from a memory, they are sent out from the shade of Ermoor in the cycle of repeating Varosse's failed mission while also trying to uncover the mysteries they find themselves in now.
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -118,7 +124,12 @@ test goes here
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-text goes here
+### Shade of Ermoor
+A world created from the memories of Varosse, its all he can recall of what once was.  This is where the players find themselves after applying to be PEACEKEEPERS.  The players are forced into reality soon after in a crash that pushes them into an inhospitable landscape.  Every player passes through this realm when Varosse dreams.
+
+### Hyperdulia
+A huge crater that sparsely populated by shacks and the like, now infested by a pit of worms.  The Child of Worm cult is drawn to this place, displacing the former residents or forcibly converting them through profane rituals.  Buried beneath the rot and ash is the ruins of the old Ermoor Outpost.  
+
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
