@@ -8,7 +8,7 @@ _World Information for Blightworld is listed on this category page. Please see b
 # NPCs
 **NPCs** in Blightworld are characters who are initially friendly to the player. Some of these characters may become hostile in specific situations, such as if attacked, negative experience with players, or due to story progression. As the Planet is very dangerous, most NPCs will always be wary of player characters, unless they themselves are able-bodied and capable of fighting, in which case they may be called upon as allies from time to time.
 
-`**⚠️ NPCs in Alphabetical Order**`
+`⚠️ NPCs in Alphabetical Order`
 
 [Clinician (Memory)] | [Quartermaster (Memory)] | [Schematics Lady (Memory)] | [Sickly Will] | [Varrose (Memory)]
 
