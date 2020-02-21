@@ -45,11 +45,10 @@ The first of the post-Catalyst studies of Flux are conducted by the Guardians, w
 
 The Galactic Autocratic Federacy is born, ruled over by a leader known as The Unarch.  There are still pockets of dangerous systems throughout the universe, and a great unknown waiting to be discovered.
 
-JUMP TO : 
+`JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
-[NPCs & Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Secondary Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#secondary-characters) • 
+[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
 [Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
 [Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
 [Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
@@ -90,16 +89,75 @@ Starting off as branch of the Way of Light responsible for keeping their townshi
 #### Children of Worm
 A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed to Mind Rot, some had a moment of clarity communicated to them as the worms devoured their minds.  Those that survived, passed on the understanding.  They saw a twinkling in the sky and on the earth pointing towards a higher power somewhere deep and hidden.  Their snatchers go about hunting the unsuspecting travelers, or townsfolk, and force them to be hosts to worms.  Those that survive the process by either offered Irdust or by natural resilience either join their faith or are tossed to their pyres to re-purpose their Dust. 
 
+
+`JUMP TO : `
+[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
+[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
+[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
+[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
+[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
+[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+
 ## Notable NPCs and Characters
 
-## Secondary Characters
+`JUMP TO : `
+[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
+[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
+[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
+[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
+[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
+[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
 ## Areas
 
+`JUMP TO : `
+[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
+[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
+[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
+[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
+[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
+[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+
 ## Enemies
 
+`JUMP TO : `
+[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
+[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
+[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
+[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
+[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
+[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+
 ## Various
- 
+
+`JUMP TO : `
+[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
+[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
+[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
+[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
+[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
+[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+
 ## Chronology
+
+`JUMP TO : `
+[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
+[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
+[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
+[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
+[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
+[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
 ## Endings
