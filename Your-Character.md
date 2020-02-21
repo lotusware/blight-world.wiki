@@ -11,7 +11,7 @@ Depending on whether you agree or disagree with the Upbringing & Aspiration stat
 ### Upbringings, Aspirations, and Ideals
 When you increase an **Attribute** through your answers, the corresponding **Attribute** pair will decrease an equal amount.  The **Attribute** pairs are:
 HEART | SOUL | MIND
-------|------|------
+------ | ------ | ------
 Fortitude & Finesse | Strength & Skill | Intelligence & Insight
 
 Upbringing | Aspiration | Ideal | Favored Attribute 
