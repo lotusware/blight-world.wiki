@@ -55,6 +55,8 @@ The Galactic Autocratic Federacy is born, ruled over by a leader known as The Un
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
+***
+
 ## Story Concepts
 
 ##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
@@ -100,7 +102,13 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
+***
+
 ## Notable NPCs and Characters
+
+##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+
+***
 
 `JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
@@ -111,9 +119,15 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 [Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+
+***
 
 ## Areas
 
+##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+
+***
+
 `JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -123,9 +137,15 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 [Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+
+***
 
 ## Enemies
 
+##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+
+***
+
 `JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -135,9 +155,15 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 [Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+
+***
 
 ## Various
 
+##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+
+***
+
 `JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -147,9 +173,14 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 [Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+
+***
 
 ## Chronology
 
+##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+
+***
 `JUMP TO : `
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -160,4 +191,10 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
+***
+
 ## Endings
+
+##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+
+***
