@@ -14,7 +14,7 @@ _The official **Blightworld Wiki** has the latest and most complete information 
 [Items](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#items)
 
 ## [The World & Inhabitants](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants)
-World Information • Locations Overview • NPCs • Merchants & Masters • Enemies • Lore
+Locations Overview • NPCs • Merchants & Masters • Enemies • Lore
 
 ## [Guides &  Help](https://github.com/lotusware/blight-world/wiki/Guides-&-Help)
 New Player Help • Walkthroughs • Progression Routes
