@@ -8,7 +8,10 @@ _The official **Blightworld Wiki** has the latest and most complete information 
 [How to Play](https://github.com/lotusware/blight-world/wiki/Your-Character#how-to-play)
 
 ## [Equipment & Items](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)
-Equipment • Weapons • Attire • Items
+[Equipment](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#equipment) • 
+[Weapons](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#weapons) • 
+[Attire](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#attire) • 
+[Items](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#items)
 
 ## [The World & Inhabitants](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants)
 World Information • Locations Overview • NPCs • Merchants & Masters • Enemies • Lore
