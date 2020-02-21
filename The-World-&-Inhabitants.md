@@ -1,6 +1,6 @@
 _World Information for Blightworld is listed on this category page. Please see below to find out more about the World, its surroundings, its lore and its inhabitants including NPCs, enemies and bosses the player may encounter._
 
-#####`⚠️ Potential SPOILERS will be marked with a Warning Sign ⚠️`
+##### `⚠️ Potential SPOILERS will be marked with a Warning Sign ⚠️`
 
 # Locations Overview
 **Locations** in Blightworld are the places and areas you may visit during gameplay. You may visit the areas to find detailed walkthroughs, Items and Maps, as well as other information about Bosses and Enemies.
