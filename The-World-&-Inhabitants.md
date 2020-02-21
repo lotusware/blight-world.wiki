@@ -71,5 +71,16 @@ Starting off as branch of the Way of Light responsible for keeping their townshi
 #### Children of Worm
 A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed to Mind Rot, some had a moment of clarity communicated to them as the worms devoured their minds.  Those that survived, passed on the understanding.  They saw a twinkling in the sky and on the earth pointing towards a higher power somewhere deep and hidden.  Their snatchers go about hunting the unsuspecting travelers, or townsfolk, and force them to be hosts to worms.  Those that survive the process by either offered Irdust or by natural resilience either join their faith or are tossed to their pyres to re-purpose their Dust. 
 
-####
+## Notable NPCs and Characters
+
+## Secondary Characters
+
+## Areas
+
+## Enemies
+
+## Various
  
+## Chronology
+
+## Endings
