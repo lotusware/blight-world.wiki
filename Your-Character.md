@@ -66,6 +66,8 @@ This will outline the basic mechanics for the game and can be used as a quick-re
 ### Performing Checks
 What you attempt to interact with the game world, for good or for bad, you perform a check.  By performing a check, you call upon one of your **8 Traits**—**Endurance**, **Resist**, **Acuity**, **Wilderness**, **Engineering**, **Intuition**, **Perception**, or **Persuasion**—and perform a d100 roll.  If you roll higher than the Stat listed under d100, the attempt is considered a fail.  You are aiming for a number as close to 0 as possible, but anything equal or less than the three Stats would correspond to a **Success** (in white), **Difficult Success** (in yellow), or **Impossible Success** (in red).
 
+A Difficult Check is twice as hard to pass where an Impossible Check is five times as hard.
+
 ### Knack
 Your **Knack** is a **Stat** that you can apply to a **Check** the second attempt onward.  At the cost of 1 additional **Action Point**, you gain a **Bonus** equal to the value of your **Knack**.  This may not seem like much on some **Traits** you are proficient in, but can actually double your chances at succeeding in some of your worst **Checks**.
 
