@@ -153,40 +153,6 @@ A huge crater that sparsely populated by shacks and the like, now infested by a 
 
 ***
 
-## Enemies
-
-##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
-
-text goes here
-
-[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
-[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
-[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
-[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
-[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
-
-***
-
-## Various
-
-##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
-
-text goes here
-
-[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
-[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
-[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
-[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
-[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
-
-***
-
 ## Chronology
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
