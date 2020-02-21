@@ -3,6 +3,8 @@ _Character Information for **Blightworld** is listed on this category page. Plea
 # Starting a Character
 There are no classes, or rolling required in creating a character.  Instead, each player is asked a series of questions and along with the provided backstory, your answers impact stats and starting equipment.  
 
+Currently, this is being done by a [multi-page web form](https://docs.google.com/forms/d/e/1FAIpQLSdmjwwZHayq47IHvxQiucQkFVtI5mC1rq6w7P7Ju3KLcgfMDg/viewform)
+
 ### Agreeing or Disagreeing
 Depending on whether you agree or disagree with the Upbringing & Aspiration statements, they will impact how wide of a spread your Attributes will have.  If both answers are the same, then it will favor a more balanced character where Agreeing with one and Disagreeing with the other will move your min and max attributes further.
 
