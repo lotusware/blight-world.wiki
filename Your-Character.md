@@ -13,7 +13,8 @@ When you increase an **Attribute** through your answers, the corresponding **Att
 
 Heart | Soul | Mind
 -----------|------------|-------
-Fortitude/Finesse | Strength/Skill | Intelligence/Insight
+Fortitude| Strength | Intelligence
+Finesse | Skill | Insight
 
 Upbringing | Aspiration | Ideal | Favored Attribute 
 -----------|------------|-------|-------------------
