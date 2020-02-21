@@ -6,10 +6,10 @@ There are no classes, or rolling required in creating a character.  Instead, eac
 Currently, this is being done by a [multi-page web form](https://docs.google.com/forms/d/e/1FAIpQLSdmjwwZHayq47IHvxQiucQkFVtI5mC1rq6w7P7Ju3KLcgfMDg/viewform)
 
 ### Agreeing or Disagreeing
-Depending on whether you agree or disagree with the Upbringing & Aspiration statements, they will impact how wide of a spread your Attributes will have.  If both answers are the same, then it will favor a more balanced character where Agreeing with one and Disagreeing with the other will move your min and max attributes further.
+Depending on whether you agree or disagree with the Upbringing & Aspiration statements, they will impact how wide of a spread your **Attributes** will have.  If both answers are the same, then it will favor a more balanced character where Agreeing with one and Disagreeing with the other will move your min and max attributes further.
 
 ### Upbringings, Aspirations, and Ideals
-Attributes are the primary Stats that determine all other characteristics.  They are divided into pairs as follows:
+**Attributes** are the primary Stats that determine all other characteristics.  They are divided into pairs as follows:
 
 Heart | Soul | Mind
 -----------|------------|-------
@@ -28,7 +28,7 @@ Family Duties | Complete Faith | Myself | SKILL
 Wealthy | Best Opportunities | Science | INTELLIGENCE
 Never Been Born | Misfortunes | Fate | INSIGHT
 
-The final three questions regarding HEART, SOUL, and MIND further impact the set of Attributes.  Note that regardless of answers, an Attribute can never be lowered to 0.
+The final three questions regarding HEART, SOUL, and MIND further impact the set of **Attributes**.  Note that regardless of answers, starting Character's **Attributes** can never be lowered to 0.
 
 
 # MAG Screens
