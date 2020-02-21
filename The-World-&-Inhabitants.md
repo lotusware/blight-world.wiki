@@ -12,8 +12,7 @@ Locations in Blightworld are the places and areas you may visit during gameplay.
 # NPCs
 
 # Merchants & Masters
-Quartermaster
-Clinician
+Merchants in Blightworld are special NPCs that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  Masters on the other hand can grant bonuses and skills, or allow alignment to different factions.
 
 # Enemies
 
