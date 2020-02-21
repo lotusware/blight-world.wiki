@@ -1,4 +1,4 @@
-# World Information
+_World Information for Blightworld is listed on this category page. Please see below to find out more about the World, its surroundings, its lore and its inhabitants including NPCs, enemies and bosses the player may encounter._
 
 # Locations Overview
 
