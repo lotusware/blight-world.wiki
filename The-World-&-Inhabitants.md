@@ -2,7 +2,7 @@ _World Information for Blightworld is listed on this category page. Please see b
 
 ***
 
-#### ⚠️ WARNING—Spoilers Ahead ⚠️ _You may want to stop reading if you haven't beaten the game yet._
+##### ⚠️ WARNING—Spoilers Ahead ⚠️ _You may want to stop reading if you haven't beaten the game yet._
 
 ***
 
@@ -22,6 +22,6 @@ Lore in Blightworld is up for interpretation by the community.  There are some f
 
 ***
 
-#### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
+##### ⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ _Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet._
 
 ***
