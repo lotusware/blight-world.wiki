@@ -20,16 +20,16 @@ Clinician
 # Lore
 Lore in Blightworld is up for interpretation by the community.  There are some facts and story elements relating to the game—provided by item descriptions or NPC dialogue outline or history available through other ERAFLUX media which is also listed here.  
 
-JUMP TO : 
-[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
-[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
-[NPCs & Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Secondary Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#secondary-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
-[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
-[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
+`JUMP TO : `
+`[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • `
+`[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • `
+`[NPCs & Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • `
+`[Secondary Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#secondary-characters) • `
+`[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • `
+`[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • `
+`[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • `
+`[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • `
+`[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)`
 
 ## History
 
