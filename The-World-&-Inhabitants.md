@@ -58,7 +58,6 @@ The Galactic Autocratic Federacy is born, ruled over by a leader known as The Un
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-***
 #### Blightworld, the Planet
 Blightworld is never referred to by name, rather, its referred to as "the Planet" by its inhabitants, or "the Sink", or "the Abyss" by other NPCs and descriptions.  The Planet itself in present-day is a labyrinthine, ruinous land that was once known as Ermoor hundreds and hundreds of years in the past.  There is no ruling government, and the Planet itself seems to be no longer attached to the outworlds or core worlds of ERAFLUX.  Rather, it was pulled into the Otherworld—and into Flux—due to the large scale experimental Photon processing which resulted in a Ermoor being engulfed and ultimately consumed in an equal but opposing reaction.  The Ermoor Outpost that the players find themselves initially never existed in the first place, being created from the memories of Varosse, who became mutated and transformed into an Otherworld entity that binds Blightworld in Flux.
 
@@ -104,8 +103,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-***
-
+test goes here
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -122,8 +120,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-***
-
+text goes here
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -140,8 +137,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-***
-
+text goes here
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -158,8 +154,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-***
-
+text goes here
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -176,7 +171,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-***
+text goes here
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -193,4 +188,13 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-***
+text goes here
+
+[History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
+[Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
+[Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
+[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
+[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
+[Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
