@@ -29,15 +29,15 @@ _World Information for Blightworld is listed on this category page. Please see b
 
 ## History
 
-#### The Otherworld
+### The Otherworld
 Otherworlders create life from the darkness from which civilizations rise and build out of the nothingness that existed
 Connection to the power of the Otherworld discovered—called Flux and after many years, naturally was used to advance technology and weapons.  Galactic War was fought across the universe. Otherworlders intervene—destroying everything and in the wake of the conflict, the Otherworlders create the World Seed which acts as the will of the Flux in their stead.
 The next of the civilizations begin to rebuild around the now planet-sized World Seed, naming the system Kaircoran.
 
-#### The Six
+### The Six
 The World Seed chooses The Six—beings bestowed a great power and knowledge—to guide the universe.  One of The Six attempts to usurp the seed but in doing so, The Six are pulled across time and space, creating great rifts from which Flux pours out.  The World Seed, instead of advancing the universe in accordance to the Otherworlders’ wills, attempts to course correct any effects due to the exploitation of these rifts.  Over time, all knowledge of the Otherworlders, the Six, and these rifts become legend and myth.
 
-#### The Galactic Autocratic Confederacy
+### The Galactic Autocratic Confederacy
 The first of the post-Catalyst studies of Flux are conducted by the Guardians, who ensured that they would continue to pass their knowledge and skill down the generations.  The first of the rifts were discovered, thanks to the help of a powerful being named Archos and through him, the rift was sealed in an object of his design called an “Atlas”.  Archos continued to commit to closing as many rifts as he could find with the help of the Guardians.  Another mysterious being emerges and hunts down Archos and his Guardians, corrupting those who desired power.  Eventually, after much conflict, The Guardians are no more aside from those following their new master.  With the shadows cast over the universe still in peoples’ minds, several core systems band together under a unified government.  
 
 The Galactic Autocratic Federacy is born, ruled over by a leader known as The Unarch.  There are still pockets of dangerous systems throughout the universe, and a great unknown waiting to be discovered.
@@ -58,33 +58,31 @@ The Galactic Autocratic Federacy is born, ruled over by a leader known as The Un
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-#### Blightworld, the Planet
+### Blightworld, the Planet
 Blightworld is never referred to by name, rather, its referred to as "the Planet" by its inhabitants, or "the Sink", or "the Abyss" by other NPCs and descriptions.  The Planet itself in present-day is a labyrinthine, ruinous land that was once known as Ermoor hundreds and hundreds of years in the past.  There is no ruling government, and the Planet itself seems to be no longer attached to the outworlds or core worlds of ERAFLUX.  Rather, it was pulled into the Otherworld—and into Flux—due to the large scale experimental Photon processing which resulted in a Ermoor being engulfed and ultimately consumed in an equal but opposing reaction.  The Ermoor Outpost that the players find themselves initially never existed in the first place, being created from the memories of Varosse, who became mutated and transformed into an Otherworld entity that binds Blightworld in Flux.
 
-#### The PEACEKEEPERS, and Keeepers
+### The PEACEKEEPERS, and Keepers
 The PEACEKEEPERS that represent the player characters are drawn from the memories of Varosse—doomed to endlessly be pulled into existence.  PEACEKEEEPERS exist throughout the universe and are not exclusive to the Planet, but those that existed solely on the Planet are simply known as Keepers and have become a corrupted shell of their former selves.  The Galactic Autocratic Federation still continues to send PEACEKEEPERS to the Planet, which the player characters do encounter. 
 
 After the first of the PEACEKEEPERS that inadvertently created the horrors that plague the Planet they about destroying any evidence of their involvement.  Soon afterwards having no semblance of peace, they became known as simply Keepers, preserving their unholy technology without halting the spreading Blight throughout the world.
 
 With the Keepers being merely a story passed down through the generations, there is little evidence that such an outpost or a technological force ever existing.  Those that do believe hold the Keepers close in their mind, hoping to uncover for themselves what secrets were unearthed.
 
-
-#### Dust
+### Dust
 The most influential element on the Planet is Dust.  It was created as a violent, opposing reaction to the creation of Photon energy when Ermoor collided with the Otherworld.  The Dust allowed some to survive the ordeal to remain somewhat grounded in the reality they found themselves in, but with others it caused a metamorphosis into Otherworldly beings.  Dust consumption became habit and addiction as there was a great amount of power to be gained from its use and misuse.  After some time, the Dust became one with the earth and atmosphere—mutating and corrupting the natural world to the point where Ermoor itself became unrecognizable.  It began to rot the minds of inhabitants and unpredictable mutations, leading to fear of its use for some.
 
-
-#### The Curse of Blight
+### Mind Rot, the Curse of Blight
 A wide range of sickness that impacts those on the Planet, most common of which is Mind Rot—a blood disease that's caused by Dust-corrupted parasites that burrow into the brain and eyes.  In its early stage, they become very confused and tired, usually succumbing to other problems such as difficulty breathing, walking, and talking.  Eventually as the parasites burrow deeper into the head the victim becomes paranoid and violent, attacking on sight if they still have the capability to do so.  There is little that can be done at this point, but if caught early and given a healthy dose of Irdust, it will force the parasites to lay dormant.  This discovery led to the a worm-worshiping cult known as the Children of Worm who see this as the next stage of evolution of humanity and a road to freedom from reliance on Dust.
 
 Those that have consumed large amounts of Dust sometimes may end up as Otherwordly beings—monstrosities capable of immense power.  Very few are able to maintain their mental stability at this point, instead acting in unknowable ways as if led by some divine purpose beyond understanding.
 
-#### The Way of Light
+### The Way of Light
 Those that keep the oral history of the Planet, though the original name has since been forgotten.  This group strives to resist Dust and instead continues their lives as simply as possible, believing that through earnestness and humility the curse of the Planet can be lifted.  Instead of relying on Irdust to stave off the Mind Rot the accepted course of action was an honorable death before the effects became too severe.  Eventually becoming a pseudo-religious organization, they attempt to set up safe havens where the weary can rest, receive aid and supplies, and follow their teachings.  Those afflicted souls are sent out from their camps to preach the shunning of Dust and encouragement in joining the Way of Light before their own eventual time comes.
 
-#### The Verdict
+### The Verdict
 Starting off as branch of the Way of Light responsible for keeping their townships safe, they eventually put the Way of Light behind them, forming the Verdict.  They dedicate their lives to eradicating all traces of the Blight--Mind Rot, Worms, Snatchers, and everything they perceive as not of this world, in their attempt to cleanse the Planet from its evil.
 
-#### Children of Worm
+### Children of Worm
 A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed to Mind Rot, some had a moment of clarity communicated to them as the worms devoured their minds.  Those that survived, passed on the understanding.  They saw a twinkling in the sky and on the earth pointing towards a higher power somewhere deep and hidden.  Their snatchers go about hunting the unsuspecting travelers, or townsfolk, and force them to be hosts to worms.  Those that survive the process by either offered Irdust or by natural resilience either join their faith or are tossed to their pyres to re-purpose their Dust. 
 
 
