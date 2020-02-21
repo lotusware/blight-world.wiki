@@ -20,6 +20,8 @@ Clinician
 # Lore
 Lore in Blightworld is up for interpretation by the community.  There are some facts and story elements relating to the game—provided by item descriptions or NPC dialogue outline or history available through other ERAFLUX media which is also listed here.  
 
+## History
+
 ### The Otherworld
 Otherworlders create life from the darkness from which civilizations rise and build out of the nothingness that existed
 Connection to the power of the Otherworld discovered—called Flux and after many years, naturally was used to advance technology and weapons.  Galactic War was fought across the universe. Otherworlders intervene—destroying everything and in the wake of the conflict, the Otherworlders create the World Seed which acts as the will of the Flux in their stead.
