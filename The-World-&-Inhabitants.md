@@ -14,6 +14,17 @@ _World Information for Blightworld is listed on this category page. Please see b
 **Merchants** in Blightworld are special **NPCs** that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  **Masters** on the other hand can grant bonuses and skills, or allow alignment to different factions.
 
 # Enemies
+### Natural Creatures
+Either creatures that are immune to Dust or have adapted over the years to live within this environment, such as Caindars, Hildelte, and Bugbears.
+
+### Blighted
+A corrupted group of monsters and foes that have succumbed to the effects of Dust or Parasitic Influence.  This includes Tar, Mindless, and Snatchers.
+
+### Constructs
+There are several examples of robotic or machines that populate the world.  Immune to the effects of Dust, they exist exactly as they were designed—aside from any malfunctions over the years.
+
+### Abarrations
+Creatures that have no place in this world coming from the gaps between dimensions and are strange and alien and ultimately dangerous and unpredictable. 
 
 # Lore
 **Lore** in Blightworld is up for interpretation by the community.  There are some facts and story elements relating to the game either provided by item descriptions or NPC dialogue.  Additionally, history available through other ERAFLUX media is also listed here.  
