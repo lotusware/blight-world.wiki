@@ -2,10 +2,12 @@
 
 _The official **Blightworld Wiki** has the latest and most complete information on equipment, items, locations, secrets, characters, quests, and maps. Find out what you nee to know about the game by clicking on the links below._
 
-## [![Your Character](https://blight.world/wiki/wiki-yourcharacter.png)](https://github.com/lotusware/blight-world/wiki/Your-Character)
+[![Your Character](https://blight.world/wiki/wiki-yourcharacter.png)](https://github.com/lotusware/blight-world/wiki/Your-Character)
 [Starting a Character](https://github.com/lotusware/blight-world/wiki/Your-Character#starting-a-character) • 
 [MAG Screens](https://github.com/lotusware/blight-world/wiki/Your-Character#mag-screens) • 
 [How to Play](https://github.com/lotusware/blight-world/wiki/Your-Character#how-to-play)
+
+***
 
 ## [Equipment & Items](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)
 [Equipment](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#equipment) • 
