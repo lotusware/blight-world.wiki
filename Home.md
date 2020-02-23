@@ -22,10 +22,12 @@ Locations Overview • NPCs • Merchants & Masters • Enemies • Lore
 
 ***
 
-## [Guides &  Help](https://github.com/lotusware/blight-world/wiki/Guides-&-Help)
+## [![Guides &  Help](https://blight.world/wiki/wiki-guideshelp.png)](https://github.com/lotusware/blight-world/wiki/Guides-&-Help)
 New Player Help • Walkthroughs • Progression Routes
 
-## [Media](https://github.com/lotusware/blight-world/wiki/Media)
+***
+
+## [![Media](https://blight.world/wiki/wiki-media.png)](https://github.com/lotusware/blight-world/wiki/Media)
 Artwork • Music • Screenshots 
 ***
 
