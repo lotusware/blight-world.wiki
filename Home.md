@@ -9,14 +9,18 @@ _The official **Blightworld Wiki** has the latest and most complete information 
 
 ***
 
-## [Equipment & Items](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)
+## [![Equipment & Items](https://blight.world/wiki/wiki-equipmentitems.png)](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)
 [Equipment](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#equipment) • 
 [Weapons](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#weapons) • 
 [Attire](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#attire) • 
 [Items](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#items)
 
-## [The World & Inhabitants](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants)
+***
+
+## [![The World & Inhabitants](https://blight.world/wiki/wiki-worldinhabitants.png)](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants)
 Locations Overview • NPCs • Merchants & Masters • Enemies • Lore
+
+***
 
 ## [Guides &  Help](https://github.com/lotusware/blight-world/wiki/Guides-&-Help)
 New Player Help • Walkthroughs • Progression Routes
