@@ -25,7 +25,7 @@ A corrupted group of monsters and foes that have succumbed to the effects of Dus
 ### Constructs
 There are several examples of robotic or machines that populate the world.  Immune to the effects of Dust, they exist exactly as they were designed—aside from any malfunctions over the years.
 
-### Abarrations
+### Aberrations
 Creatures that have no place in this world coming from the gaps between dimensions and are strange and alien and ultimately dangerous and unpredictable. 
 
 # Lore
@@ -34,9 +34,7 @@ Creatures that have no place in this world coming from the gaps between dimensio
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -59,9 +57,7 @@ The Galactic Autocratic Federacy is born, ruled over by a leader known as The Un
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -102,9 +98,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -125,9 +119,7 @@ The players are PEACEKEEPERS created from the subconscious memories of Varrose. 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -147,9 +139,7 @@ A huge crater that sparsely populated by shacks and the like, now infested by a 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -164,9 +154,7 @@ text goes here
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -176,13 +164,25 @@ text goes here
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-text goes here
+### 1st Ending: Recurring Nightmare
+* A Neutral Ending where you are no longer bound to Varrose's Memory, and decide to kill him. 
+* Ermoor, still cursed with Blight, and no longer having Varrose bind the two worlds together the planet gets pulled into the Otherworld where you then wake up back on Ship-1125 in your cryopods, thus repeating the cycle.
+
+### 2nd Ending: Scattered Ashes
+* A Neutral Ending where you are still bound to Varrose's Memory.  After killing him, you fade away into Dust yourself as the world slowly brightens with the dawn of a new morning.
+* Ermoor is freed from being bound to the Otherworld.  No longer cursed with Blight, the old planet of Ermoor slowly sheds its mantle of darkness, the Dust scattered through the air being now no more than plain ash. 
+
+### 3rd Ending: Echoes of the Past
+* Being no longer bound to Varosse's Memory, after killing him you bring about a calm to all those still tied to his nightmares and the exist as their own beings.
+* Ermoor is freed from being bound to the Otherworld and begins to shed its mantle of darkness, the Dust scattered through the air being now no more than plain ash.
+* The team looks on towards a new morning and are honored as the Blight's prophetic saviors.  
+
+
+
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
-[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies-1) • 
-[Various](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#various) • 
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
