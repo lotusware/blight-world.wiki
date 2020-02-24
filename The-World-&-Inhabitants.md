@@ -10,13 +10,18 @@ _World Information for Blightworld is listed on this category page. Please see b
 # NPCs
 **NPCs** in Blightworld are characters who are initially friendly to the player. Some of these characters may become hostile in specific situations, such as if attacked, negative experience with players, or due to story progression. As the Planet is very dangerous, most **NPCs** will always be wary of player characters, unless they themselves are able-bodied and capable of fighting, in which case they may be called upon as allies from time to time.
 
-##### `⚠️ NPCs in Alphabetical Order` [Caretes, Executioner] • [Clinician¹] • Locust • "Old Emmett" Ollemet • [Quartermaster¹] • [Schematics Lady¹] • [Sickly Will] • The Librarian • [Varrose¹] • Zealout Skoel 
+##### `⚠️ NPCs in Alphabetical Order` [Caretes, Executioner] • [Clinician¹] • [Locust] • [Old Emmett] • [Quartermaster¹] • [Schematics Lady¹] • [Sickly Will] • [The Librarian] • [Varrose¹] • Zealout Skoel 
 _¹Encountered as a "memory" in Ermoor Outpost_
 
 # Merchants & Masters
 **Merchants** in Blightworld are special **NPCs** that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  **Masters** on the other hand can grant bonuses and skills, or allow alignment to different organizations.  Although they cannot be recruited as Allies but if killed, they can return as a Revenant, albeit with limited interaction.
 
-
+	| Ollemet "Old Emmett" | Caretes, Executioner |	Zealout Skoel | The Librarian
+--------|----------------------|----------------------|---------------|-----------------
+Master of | Way of Light | The Verdict | Children of Worm | Keepers
+Area | Seaside Cottage | Blighted Copse | The Crater | Ruinous Outpost
+Effects while aligned | Increases Calm by 500 for each resident of the Cottage | Delivering a killing blow to an enemy restores 1 AP | Immune to Mind Rot / Increases Dust gained / Mind Worms, Snatchers no longer hostile / Way of Light no longer friendly / The Verdict becomes hostile | Increases Perception by 10 |
+Deepen Alignment | Asking others to come to the Cottage | Killing Bosses | Give Living Fluid | Migrating Data Logs
 
 # Enemies
 ### Natural Creatures
