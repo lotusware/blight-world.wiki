@@ -6,8 +6,8 @@
 * Using an item or changing equipment in Combat
 
 ### I want to do something, but I don't know what Trait to Check
-* **Endurance:** Lifting something heavy, afflicted with an ailment, avoid being pushed, resisting adverse conditions
-* **Resist:** Being forced to do something, being sent into a frenzy, targeted by Flux damage
+* **Endurance:** Lifting something heavy, afflicted with an ailment, avoid being pushed, resisting hot/cold conditions
+* **Resist:** Being forced to do something, being sent into a frenzy, targeted by an otherworldly attack
 * **Acuity:** Eye for detail, affinity for small electronics, identify things up close
 * **Wilderness:** Making camp, interacting with passive beasts, retrieving items from a corpse
 * **Engineering:** Building something, repairing something large and mechanical, destroying a structure
