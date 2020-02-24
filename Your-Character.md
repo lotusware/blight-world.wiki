@@ -44,7 +44,7 @@ Displayed as **Attributes**, these stats are largely unused during gameplay but 
 * **Intelligence**—a measure of smarts and know-how.  Improves support items, Flux Points, Acuity, Engineering, and Knack
 * **Insight**—better grasp of the unknown and instinct. Improves Flux scaling, Resist, Intuition, Perception, and Wilderness
 
-### [CHECKS](https://blight.world/assets/ui/checks.png)
+### ![CHECKS](https://blight.world/assets/ui/checks.png)
 The stats that are primarily used for Checks are Traits.
 
 * _**Knack**—although not a primary Trait, it can grant a bonus to all other Traits.  If at first you don't succeed..._
@@ -57,24 +57,24 @@ The stats that are primarily used for Checks are Traits.
 * **Perception**—Seeing or hearing the unknown and likelihood of successful searches.  Used in checks where it may not be immediately obvious what you're looking for.
 * **Persuasion**—Convincing others your way is best and quality of information gained.  For Checks where things are not going as planned in a conversation or possibly to used to gain unlikely allies.
 
-### [COMBAT](https://blight.world/assets/ui/combat.png)
+### ![COMBAT](https://blight.world/assets/ui/combat.png)
 This screen indicates the Equipped Weapon, as well as immediately relevant Combat Stats
 * **Accuracy**—How likely a ranged attack will hit its target in ideal range, with the yellow Stat being chance to hit when the target is out of range, or otherwise obstructed.  Accuracy comes into play in for Melee attacks but only in specific situations.
 * **Agility**—How quickly and frequently a player can act in combat.
 * **Dodge**—Likelihood of being able to avoid an attack.  In the event something can't be dodged, an Endurance Check may come into play.
 
-### [EQUIP](https://blight.world/assets/ui/equip.png)
+### ![EQUIP](https://blight.world/assets/ui/equip.png)
 _Due to how the app is built, there is currently no way for players to change what is equipped in-app, instead this action is controlled by the Host.  When Blightworld is out of beta, this function will be available to players._
 
 Your currently equipped Weapon and Attire will be displayed here.  A character can only equip one weapon at a time, as well as one piece of Head attire and one Body.  On this screen, it will list which currently held equipment is active (as indicated by a check mark) as well as the Name, Description, and any applicable rolls.  
 
 In an equipment's description, it will also display any **Damage Types**, ** Ammo Requirements**, abilities or effects, flavor text, what stat is affecting the roll, and what impact on stats the equipment will have.  A character can only hold 5 **Weapons** and 3 pieces of Head and Body Attire each.
 
-### [ITEMS](https://blight.world/assets/ui/items.png)
+### ![ITEMS](https://blight.world/assets/ui/items.png)
 
 A character can hold up to 8 unique items in their **Inventory**.  Most items will stack as displayed by the number under the icon, indicating the type of weapon.  Also included on this screen is the item name, any effect or flavor text, and the roll.  If an item does not require a roll to determine effect, then it will be listed as "None".
 
-### [LOGS](https://blight.world/assets/ui/logs.png)
+### ![LOGS](https://blight.world/assets/ui/logs.png)
 The **Data Logs** serve several unique functions.  Where traditional RPGs like Dungeons & Dragons may have players use a notepad or a character sheet to keep track of information that may be relevant, the Data Log acts like a personal quest/objective tracker.  From time to time, it may offer up hints as to what to do next, or provide more flavor or puzzles to encounters in Blightworld. 
 
 Each player has a unique Data Log with any shared data be colored in yellow.  Any clickable Logs will be colored in green and may contain information of great importance.  Not all Logs will be immediately helpful and some may be blatantly misleading so its up to each player to decide what they want to share with the team or act on.
