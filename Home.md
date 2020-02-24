@@ -18,7 +18,11 @@ _The official **Blightworld Wiki** has the latest and most complete information 
 ***
 
 ## [The World & Inhabitants](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants)
-Locations Overview • NPCs • Merchants & Masters • Enemies • Lore
+[Locations Overview](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#locations-overview) • 
+[NPCs](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#npcs) • 
+[Merchants & Masters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#merchants--masters) • 
+[Enemies](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#enemies) • 
+[Lore](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#lore)
 
 ***
 
