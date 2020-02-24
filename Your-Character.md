@@ -32,9 +32,9 @@ The final three questions regarding HEART, SOUL, and MIND further impact the set
 
 
 # MAG Screens
-The **MAG** (Management Assist Gear) is a web-based app that helps track everything that a player would want to know about their player character.  
+The **MAG** (Management Assist Gear) is a [web-based app](https://blight.world/team/dev) that helps track everything that a player would want to know about their player character.  It was designed for Mobile, so it can be held in portrait (compact) or landscape (detailed) as well as being displayed on Desktop.
 
-### Attributes
+### STATUS / Attributes
 Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightworld**.  The Attributes are largely unused during gameplay but are what influences Traits and—along with Equipment—impact Combat numbers.
 
 * **Fortitude**—the character's hardiness and stability.  Improves Endurance, Hit Points, Flux Points, Resist, and Accuracy
@@ -44,7 +44,7 @@ Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightwo
 * **Intelligence**—a measure of smarts and know-how.  Improves support items, Flux Points, Acuity, Engineering, and Knack
 * **Insight**—better grasp of the unknown and instinct. Improves Flux scaling, Resist, Intuition, Perception, and Wilderness
 
-### Traits
+### CHECKS / Traits
 * _**Knack**—although not a primary Trait, it can grant a bonus to all other Traits.  If at first you don't succeed..._
 * **Endurance**—withstand weariness and will result in less severe ailments.  Can also be used in checks in feats of drawn-out strength.
 * **Resist**—Prevent attempted persuasions and stop the horrors of the mind.  Used in checks where otherworldly influence may be at play.
@@ -55,10 +55,22 @@ Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightwo
 * **Perception**—Seeing or hearing the unknown and likelihood of successful searches.  Used in checks where it may not be immediately obvious what you're looking for.
 * **Persuasion**—Convincing others your way is best and quality of information gained.  For Checks where things are not going as planned in a conversation or possibly to used to gain unlikely allies.
 
-### Combat
+### COMBAT / Equipped Weapon, Combat Stats
 * **Accuracy**—How likely your ranged attack will hit your target in ideal range, with the yellow Stat being chance to hit when your target is out of range, or otherwise obstructed.  Accuracy comes into play in for Melee attacks but only in specific situations.
 * **Agility**—How quickly and frequently you can act in combat.
 * **Dodge**—Likelihood of being able to avoid an attack.  In the event something can't be dodged, an Endurance Check may come into play.
+
+### EQUIP / Weapons, Head, Body
+_Currently, there is no way to change your own equipment due to how the app was built.  When Blightworld is out of beta, this function will be available._
+
+Your currently equipped Weapon and Attire will be displayed here.  A character can only equip one weapon at a time, as well as one piece of Head attire and one Body.  On this screen, it will list which currently held equipment is active (as indicated by a check mark) as well as the Name, Description, and any applicable rolls.  
+
+In an equipment's description, it will also display any **Damage Types**, ** Ammo Requirements**, abilities or effects, flavor text, what stat is affecting the roll, and what impact on your stats the equipment will have.  A character can only hold 5 **Weapons** and 3 pieces of Head and Body Attire each.
+
+### ITEMS / Inventory
+
+### LOGS / Data Logs
+
 
 # How to Play
 This will outline the basic mechanics for the game and can be used as a quick-reference guide.  Although not a comprehensive rules guide (most of the rules are programmed into the game engine) it does explain how to interact with the game world as a player.
