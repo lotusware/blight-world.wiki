@@ -34,7 +34,7 @@ Creatures that have no place in this world coming from the gaps between dimensio
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -57,7 +57,7 @@ The Galactic Autocratic Federacy is born, ruled over by a leader known as The Un
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -98,7 +98,7 @@ A grotesque cult of worm-worshipers.  When the first of the afflicted succumbed 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -119,7 +119,7 @@ The players are PEACEKEEPERS created from the subconscious memories of Varrose. 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -139,7 +139,7 @@ A huge crater that sparsely populated by shacks and the like, now infested by a 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -154,7 +154,7 @@ text goes here
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
 
@@ -183,6 +183,6 @@ text goes here
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
 [Characters](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#notable-npcs-and-characters) • 
-[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) •  
+[Areas](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#areas) • 
 [Chronology](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#chronology) • 
 [Endings](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#endings)
