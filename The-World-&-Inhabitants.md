@@ -166,14 +166,14 @@ A huge crater that sparsely populated by shacks and the like, now infested by a 
 * At a certain point in Varosse's dreams, he rips them violently into existence just above the Planet where they begin a descent that escalates soon after they pick up a distress signal.
 * They crash land on the planet with their only goals to figure out what happened, set up their own distress signal, and find the only other PEACEKEEPER signal that had been picked up.
 * Things get strange when things don't quite add up.  There are inconsistencies in their own reporting and knowledge and they realize that they never left Ermoor but somehow have been jolted 300 years through time.
-* The team can then attempt to:
-  * Find the Archos Atlas
-  * Find the Gate the binds Ermoor to the Otherworld
+* Based on the direction they're given, the team can then attempt to:
+  1. Find the Archos Atlas
+  2. Find the Gate the binds Ermoor to the Otherworld
     * If the team closes the gate with Varrose alive it triggers the 2nd Ending. Varrose and the protagonists fade away to dust in doing so.
-  * Find the source of this nightmare world (Varrose)
+  3. Find the source of this nightmare world (Varrose)
     * If the team DOES NOT have the Archos Atlas required to close the gate to the Otherworld, killing Varrose here triggers the **1st Ending**, consuming the planet with Blight and repeating the cycle
     * If the team DOES have the Archos Atlas, killing Varrose here triggers **3rd Ending**, releasing the protagonists and the planet from the curse.
-    * Leaving Varrose alive either way does not trigger an ending, but players will have the option to come back and put him to sleep, as is his wish after you confirm the gate has been closed and the world will return to what it once was.
+    * Leaving Varrose alive either way does not trigger an ending, but players will have the option to come back and put him out of his misery, as is his wish but only AFTER you confirm the gate has been closed and the world will return to what it once was.
   
 
 
