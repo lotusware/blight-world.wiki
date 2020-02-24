@@ -149,7 +149,34 @@ A huge crater that sparsely populated by shacks and the like, now infested by a 
 
 ##### `⚠️ WARNING—MASSIVE Spoilers Ahead ⚠️ Don't keep reading if you want to deduce things by yourself or haven't beaten the game yet!`
 
-text goes here
+#### Before game events:
+* The Unarch sends a division of Peacekeepers to the far off planet of Ermoor to set up an outpost, led by Commanding Officer Varrose
+* The primary objective is to search for an Archos Atlas, determined to be nearby
+* Varrose and his team, while searching for the Atlas, come across a way to process light energy, calling it Photon.
+* Due to how close Ermoor was to a gate, Photon development and production stretched the Otherworld through the gate, engulfing the planet in catastrophe and creating a blight over the entire planet
+* The all consuming Dust created in the ensuing explosion and Photon reactions corrupted and mutated all living things on the planet
+* Varrose, now very much beyond saving and a aberration himself, burrowed himself away and fell into a deep sleep wracked with guilt over what he had done to himself and everyone else under his ward
+* Through his new powers, he fed into the Otherworld and created living beings from his memories in this in-between world as a cry for help and forgiveness
+* This goes on for hundreds of years until the entire Planet is now blighted, dangerous, and outside the proper flow of time and space
+* He dreams...
+
+#### In-game events:
+* Varrose creates the player Characters and a fictional application for the PEACEKEEPERS. The protagonists join up, but are selected on a special rescue mission to an unknown area of space and for unknown reasons, travelling to this system is done blindly.
+* At a certain point in Varosse's dreams, he rips them violently into existence just above the Planet where they begin a descent that escalates soon after they pick up a distress signal.
+* They crash land on the planet with their only goals to figure out what happened, set up their own distress signal, and find the only other PEACEKEEPER signal that had been picked up.
+* Things get strange when things don't quite add up.  There are inconsistencies in their own reporting and knowledge and they realize that they never left Ermoor but somehow have been jolted 300 years through time.
+* The team can then attempt to:
+  * Find the Archos Atlas
+  * Find the Gate the binds Ermoor to the Otherworld
+    * If the team closes the gate with Varrose alive it triggers the 2nd Ending. Varrose and the protagonists fade away to dust in doing so.
+  * Find the source of this nightmare world (Varrose)
+    * If the team DOES NOT have the Archos Atlas required to close the gate to the Otherworld, killing Varrose here triggers the **1st Ending**, consuming the planet with Blight and repeating the cycle
+    * If the team DOES have the Archos Atlas, killing Varrose here triggers **3rd Ending**, releasing the protagonists and the planet from the curse.
+    * Leaving Varrose alive either way does not trigger an ending, but players will have the option to come back and put him to sleep, as is his wish after you confirm the gate has been closed and the world will return to what it once was.
+  
+
+
+
 
 [History](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#history) • 
 [Story Concepts](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants#story-concepts) • 
@@ -169,7 +196,7 @@ text goes here
 * Ermoor, still cursed with Blight, and no longer having Varrose bind the two worlds together the planet gets pulled into the Otherworld where you then wake up back on Ship-1125 in your cryopods, thus repeating the cycle.
 
 ### 2nd Ending: Scattered Ashes
-* A Neutral Ending where you are still bound to Varrose's Memory.  After killing him, you fade away into Dust yourself as the world slowly brightens with the dawn of a new morning.
+* A Neutral Ending where you are still bound to Varrose's Memory.
 * Ermoor is freed from being bound to the Otherworld.  No longer cursed with Blight, the old planet of Ermoor slowly sheds its mantle of darkness, the Dust scattered through the air being now no more than plain ash. 
 
 ### 3rd Ending: Echoes of the Past
