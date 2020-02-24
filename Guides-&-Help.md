@@ -4,17 +4,6 @@
 * There are no classes in Blightworld, rather stats are determined "automagically" when you [start a character](https://github.com/lotusware/blight-world/wiki/Your-Character#starting-a-character).  If you want a "milquetoast" character, don't "agree" or "disagree" with any statements and "Believe in Nothing".
 * You'll find your own style of play developing as you progress.  There are no minimum requirements on equipment, although some will favor one attribute over another.  
 
-#### What does XYZ mean in my Data Log?
-The Data Log is one part useful and one part flavor.  Its possible that it is indicating how off track you are, or if there is anything behind-the-scenes going on with your character.  Or perhaps its hinting at something far in the future...  Anything you come across in your Data Log has been put there purposefully.
-
-#### How do I level up?
-* There is no leveling up in Blightworld, but the closest thing would be gaining Bonuses on your Attributes through equipment and through consuming Dust.  
-* You need to talk with Old Emmett after acquiring at least 1 Dust Fragment, after which the ability to Breathe or Scatter Dust is available any time you make camp.  Breathing Dust will increase an attribute of your choice by 0.5.
-
-#### What's the difference between Dust and Dust Fragments?
-* In-game, Dust is collected by burning your items at camp, Selling to a Merchant, or by defeating modified enemies where dust Fragments are only dropped by NPCs and Bosses.  Dust is placed in your inventory where you can choose to Scatter or Breathe when you make camp where Dust Fragments can be consumed to gain the effect immediately.  When dying, you will lose half of your held Dust, rounded down.
-* As a viewer, acquiring Dust is explained in [Twitch's Channel Points Guide](https://help.twitch.tv/s/article/channel-points-guide?language=en_US#viewers)
-
 #### What Trait do I use when I want to do something?
 The best way to handle a situation is explain what your character is trying to do.  The Principal will then tell you how that correlates to one of the 8 Traits.  If you're still not sure, then Principal may phrase it along the lines of "It seems like he may lying"  or "he's acting shifty, as though he was hiding something" is a pretty good indicate you should do an Intuition check.
 
@@ -35,8 +24,19 @@ Here are a few examples of each Trait and when to use them:
 * Using an item or changing equipment in Combat
 * Performing a Dodge when attacked
 
+#### What does XYZ mean in my Data Log?
+The Data Log is one part useful and one part flavor.  Its possible that it is indicating how off track you are, or if there is anything behind-the-scenes going on with your character.  Or perhaps its hinting at something far in the future...  Anything you come across in your Data Log has been put there purposefully.
+
 #### When should we set up camp?
 There is a chance of an Encounter to happen through the night when resting.  With that in mind, its best to rest before all of your team is out of Action Points just in case one of you needs to take action through the night. 
+
+#### How do I level up?
+* There is no leveling up in Blightworld, but the closest thing would be gaining Bonuses on your Attributes through equipment and through consuming Dust.  
+* You need to talk with Old Emmett after acquiring at least 1 Dust Fragment, after which the ability to Breathe or Scatter Dust is available any time you make camp.  Breathing Dust will increase an attribute of your choice by 0.5.
+
+#### What's the difference between Dust and Dust Fragments?
+* In-game, Dust is collected by burning your items at camp, Selling to a Merchant, or by defeating modified enemies where dust Fragments are only dropped by NPCs and Bosses.  Dust is placed in your inventory where you can choose to Scatter or Breathe when you make camp where Dust Fragments can be consumed to gain the effect immediately.  When dying, you will lose half of your held Dust, rounded down.
+* As a viewer, acquiring Dust is explained in [Twitch's Channel Points Guide](https://help.twitch.tv/s/article/channel-points-guide?language=en_US#viewers)
 
 ## Tips
 * **Dying is expected** from time to time, so in situations where you are caught off guard and wholly unprepared for a big fight, save your ammo and consumable items for when you come back to challenge the foe again
