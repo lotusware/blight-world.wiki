@@ -5,7 +5,7 @@ _World Information for Blightworld is listed on this category page. Please see b
 # Locations Overview
 **Locations** in Blightworld are the places and areas you may visit during gameplay. You may visit the areas to find detailed walkthroughs, Items and Maps, as well as other information about Bosses and Enemies.
 
-##### `⚠️ Locations in Alphabetical Order`  
+##### `⚠️ Locations in Alphabetical Order` 
 
 # NPCs
 **NPCs** in Blightworld are characters who are initially friendly to the player. Some of these characters may become hostile in specific situations, such as if attacked, negative experience with players, or due to story progression. As the Planet is very dangerous, most **NPCs** will always be wary of player characters, unless they themselves are able-bodied and capable of fighting, in which case they may be called upon as allies from time to time.
