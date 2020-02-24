@@ -74,7 +74,7 @@ In an equipment's description, it will also display any **Damage Types**, ** Amm
 
 A character can hold up to 8 unique items in their **Inventory**.  Most items will stack as displayed by the number under the icon, indicating the type of weapon.  Also included on this screen is the item name, any effect or flavor text, and the roll.  If an item does not require a roll to determine effect, then it will be listed as "None".
 
-### ![LOGS](https://blight.world/assets/ui/logs.png)
+### ![LOGS](https://blight.world/assets/ui/log.png)
 The **Data Logs** serve several unique functions.  Where traditional RPGs like Dungeons & Dragons may have players use a notepad or a character sheet to keep track of information that may be relevant, the Data Log acts like a personal quest/objective tracker.  From time to time, it may offer up hints as to what to do next, or provide more flavor or puzzles to encounters in Blightworld. 
 
 Each player has a unique Data Log with any shared data be colored in yellow.  Any clickable Logs will be colored in green and may contain information of great importance.  Not all Logs will be immediately helpful and some may be blatantly misleading so its up to each player to decide what they want to share with the team or act on.
