@@ -4,7 +4,7 @@
 * There are no classes in Blightworld, rather stats are determined "automagically" when you [start a character](https://github.com/lotusware/blight-world/wiki/Your-Character#starting-a-character).  If you want a "milquetoast" character, don't "agree" or "disagree" with any statements and "Believe in Nothing".
 * You'll find your own style of play developing as you progress.  There are no minimum requirements on equipment, although some will favor one attribute over another.  
 
-#### What does this mean in my Data Log?
+#### What does XYZ mean in my Data Log?
 The Data Log is one part useful and one part flavor.  Its possible that it is indicating how off track you are, or if there is anything behind-the-scenes going on with your character.  Or perhaps its hinting at something far in the future...  Anything you come across in your Data Log has been put there purposefully.
 
 #### How do I level up?
