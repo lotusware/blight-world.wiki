@@ -69,6 +69,8 @@ In an equipment's description, it will also display any **Damage Types**, ** Amm
 
 ### ITEMS / Inventory
 
+A character can hold up to 8 unique items.  Most items will stack as displayed by the number under the icon, indicating the type of weapon.  Also included on this screen is the item name, any effect or flavor text, and the roll.  If an item does not require a roll to determine effect, then it will be listed as "None".
+
 ### LOGS / Data Logs
 
 
