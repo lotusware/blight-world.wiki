@@ -108,3 +108,5 @@ At a certain point when Health and Action Points is running low it may be advisa
 Well-rested | Rested | Restless
 ------------|--------|---------
 Restore all missing HP | Restore half of missing HP, rounded down | Restore 1 HP
+
+The players also have the option to **Breathe** or **Scatter** the **Dust** they've collected.  Any amount amount breathed or scattered will result in the **World State** moving towards **Ire** or **Calm**, respectively.  Except when a certain amount has been breathed, that character gains a 0.5 Bonus to the Attribute of their choice.
