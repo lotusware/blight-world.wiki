@@ -18,7 +18,7 @@ _¹Encountered as a "memory" in Ermoor Outpost_
 
 MASTERS | Old Emmett | Caretes, Executioner |	Zealout Skoel | The Librarian
 --------|----------------------|----------------------|---------------|-----------------
-Master of... | Way of Light | The Verdict | Children of Worm | Keepers
+Master of... | [Way of Light] | [The Verdict] | [Children of Worm] | [Keepers]
 Area | Seaside Cottage | Blighted Copse | The Crater | Ruinous Outpost
 
 # Enemies
