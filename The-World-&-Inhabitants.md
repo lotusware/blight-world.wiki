@@ -14,7 +14,9 @@ _World Information for Blightworld is listed on this category page. Please see b
 ¹Can be encountered as a memory in Ermoor Outpost 
 
 # Merchants & Masters
-**Merchants** in Blightworld are special **NPCs** that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  **Masters** on the other hand can grant bonuses and skills, or allow alignment to different factions.
+**Merchants** in Blightworld are special **NPCs** that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  **Masters** on the other hand can grant bonuses and skills, or allow alignment to different organizations.  Although they cannot be recruited as Allies but if killed, they can return as a Revenant, albeit with limited interaction.
+
+
 
 # Enemies
 ### Natural Creatures
