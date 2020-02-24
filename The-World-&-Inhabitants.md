@@ -16,12 +16,10 @@ _¹Encountered as a "memory" in Ermoor Outpost_
 # Merchants & Masters
 **Merchants** in Blightworld are special **NPCs** that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  **Masters** on the other hand can grant bonuses and skills, or allow alignment to different organizations.  Although they cannot be recruited as Allies but if killed, they can return as a Revenant, albeit with limited interaction.
 
- MASTERS: | Old Emmett | Caretes, Executioner |	Zealout Skoel | The Librarian
+ | Old Emmett | Caretes, Executioner |	Zealout Skoel | The Librarian
 --------|----------------------|----------------------|---------------|-----------------
 Master of... | Way of Light | The Verdict | Children of Worm | Keepers
-Area found... | Seaside Cottage | Blighted Copse | The Crater | Ruinous Outpost
-Effects while aligned | Increases Calm by 500 for each resident of the Cottage | Delivering a killing blow to an enemy restores 1 AP | Immune to Mind Rot / Increases Dust gained / Mind Worms, Snatchers no longer hostile / Way of Light no longer friendly / The Verdict becomes hostile | Increases Perception by 10 |
-Deepen Alignment | Asking others to come to the Cottage | Killing Bosses | Give Living Fluid | Migrating Data Logs
+Area | Seaside Cottage | Blighted Copse | The Crater | Ruinous Outpost
 
 # Enemies
 ### Natural Creatures
