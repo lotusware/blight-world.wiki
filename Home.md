@@ -43,3 +43,4 @@ _General Information for **Blightworld** is listed on this category page.  To fi
 * The world of **ERAFLUX** draws inspiration from [Phantasy Star](https://en.wikipedia.org/wiki/Phantasy_Star) and [Star Wars](https://en.wikipedia.org/wiki/Star_Wars)
 * In addition, **Blightworld** is influenced by [Dark Souls](https://en.wikipedia.org/wiki/Dark_Souls) and [Alien](https://en.wikipedia.org/wiki/Alien_(film))
 * The player has little direct choice over their character's stats.  Instead, "rolling a character" is done by a series of psychological questions that push the player's core stats along sliding scales
+* Features community involvement, where Twitch viewers can influence the game world for better or worse
