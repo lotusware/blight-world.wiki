@@ -10,8 +10,8 @@ _World Information for Blightworld is listed on this category page. Please see b
 # NPCs
 **NPCs** in Blightworld are characters who are initially friendly to the player. Some of these characters may become hostile in specific situations, such as if attacked, negative experience with players, or due to story progression. As the Planet is very dangerous, most **NPCs** will always be wary of player characters, unless they themselves are able-bodied and capable of fighting, in which case they may be called upon as allies from time to time.
 
-##### `⚠️ NPCs in Alphabetical Order`  [Clinician¹] | Locust | [Quartermaster¹] | [Schematics Lady¹] | [Sickly Will] | [Varrose¹]
-¹Can be encountered as a memory in Ermoor Outpost 
+##### `⚠️ NPCs in Alphabetical Order` [Caretes, Executioner] | [Clinician¹] | Locust | "Old Emmett" Ollemet | [Quartermaster¹] | [Schematics Lady¹] | [Sickly Will] | The Librarian | [Varrose¹] | Zealout Skoel 
+¹Encountered as a "memory" in Ermoor Outpost
 
 # Merchants & Masters
 **Merchants** in Blightworld are special **NPCs** that interact with the player to exchange currency, Dust, or items for other items. The player will find these vendors during regular gameplay.  **Masters** on the other hand can grant bonuses and skills, or allow alignment to different organizations.  Although they cannot be recruited as Allies but if killed, they can return as a Revenant, albeit with limited interaction.
