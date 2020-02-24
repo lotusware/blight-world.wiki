@@ -34,7 +34,7 @@ The final three questions regarding HEART, SOUL, and MIND further impact the set
 # MAG Screens
 The **MAG** (Management Assist Gear) is a [web-based app](https://blight.world/team/dev) that helps track everything that a player would want to know about their player character.  It was designed for Mobile, so it can be held in portrait (compact) or landscape (detailed) as well as being displayed on Desktop.
 
-### STATUS / Attributes
+### ![Status](https://blight.world/assets/ui/status.png) Attributes
 Stats consist of player **Traits**, **Attributes**, and **Combat** in **Blightworld**.  The Attributes are largely unused during gameplay but are what influences Traits and—along with Equipment—impact Combat numbers.
 
 * **Fortitude**—the character's hardiness and stability.  Improves Endurance, Hit Points, Flux Points, Resist, and Accuracy
