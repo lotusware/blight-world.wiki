@@ -94,3 +94,17 @@ A character's **Knack** is a **Stat** that can be applied to a **Check** the sec
 Any **Check** can be performed together as a group, or solo.  The benefit of the team is that it would improve the overall chance of success, but comes at the cost of using more **Action Points** as a whole, or additional **Failures** being added to the event.
 
 For example, everyone contributing to a **Persuasion Check** might mean a friendly **Merchant** will lower their prices, but a vengeful **Merchant** might close up shop—or possibly attack—if even one of the group fails.  It all depends on if **Failures** are being tracked, and if so, what type of **Failures**—which is information not known to the players.
+
+### Encounters, Events & Combat
+Encounters are pre-scripted Events that but do have some variance and are usually in the player's control.  Generally it will involve NPCs or objects to interact with that will progress the story or environment.  Depending on how the Encounter is handled, it may change to more Combat focused and as such generally will keep track of Failures.
+
+Events are situations that are generated favorably or unfavorably but are out of the control of the player.  Usually they are tied to a chance of occurrence when a player does something or when moving through locations.  Although there is always a potential for combat, being in a state of Combat is only considered when a player and a target are hostile and within range, or when a player attacks a target within range.  
+
+When performing Checks during an an Encounter, no Action Points are deducted (aside from using Knack) however, if an Encounter changes to an Event or to Combat, all Checks require Action Points in order to attempt.
+
+### Making Camp
+At a certain point when Health and Action Points is running low it may be advisable to Make Camp.  This will allow for the player characters to rest up, restoring all AP and a portion of their HP.  The amount of HP restored is equal to how restful the night was as determined by the area as well as a Wildnerness Check.
+
+Well-rested | Rested | Restless
+------------|--------|---------
+Restore all missing HP | Restore half of missing HP, rounded down | Restore 1 HP
