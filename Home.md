@@ -2,14 +2,14 @@
 
 _The official **Blightworld Wiki** has the latest and most complete information on equipment, items, locations, secrets, characters, quests, and maps. Find out what you nee to know about the game by clicking on the links below._
 
-## [![Your Character](https://blight.world/wiki/wiki-yourcharacter.png)](https://github.com/lotusware/blight-world/wiki/Your-Character)
+## Your Character
 [Starting a Character](https://github.com/lotusware/blight-world/wiki/Your-Character#starting-a-character) • 
 [MAG Screens](https://github.com/lotusware/blight-world/wiki/Your-Character#mag-screens) • 
 [How to Play](https://github.com/lotusware/blight-world/wiki/Your-Character#how-to-play)
 
 ***
 
-## [![Equipment & Items](https://blight.world/wiki/wiki-equipmentitems.png)](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items)
+## Equipment & Items
 [Equipment](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#equipment) • 
 [Weapons](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#weapons) • 
 [Attire](https://github.com/lotusware/blight-world/wiki/Equipment-&-Items#attire) • 
@@ -17,17 +17,17 @@ _The official **Blightworld Wiki** has the latest and most complete information 
 
 ***
 
-## [![The World & Inhabitants](https://blight.world/wiki/wiki-worldinhabitants.png)](https://github.com/lotusware/blight-world/wiki/The-World-&-Inhabitants)
+## The World & Inhabitants
 Locations Overview • NPCs • Merchants & Masters • Enemies • Lore
 
 ***
 
-## [![Guides &  Help](https://blight.world/wiki/wiki-guideshelp.png)](https://github.com/lotusware/blight-world/wiki/Guides-&-Help)
+## Guides &  Help
 New Player Help • Walkthroughs • Progression Routes
 
 ***
 
-## [![Media](https://blight.world/wiki/wiki-media.png)](https://github.com/lotusware/blight-world/wiki/Media)
+## Media
 Artwork • Music • Screenshots 
 ***
 
