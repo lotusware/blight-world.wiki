@@ -15,8 +15,8 @@ The Data Log is one part useful and one part flavor.  Its possible that it is in
 * In-game, Dust is collected by burning your items at camp, Selling to a Merchant, or by defeating modified enemies where dust Fragments are only dropped by NPCs and Bosses.  Dust is placed in your inventory where you can choose to Scatter or Breathe when you make camp where Dust Fragments can be consumed to gain the effect immediately.  When dying, you will lose half of your held Dust, rounded down.
 * As a viewer, acquiring Dust is explained in [Twitch's Channel Points Guide](https://help.twitch.tv/s/article/channel-points-guide?language=en_US#viewers)
 
-#### I want to do something, but I don't know what Trait to Check
-The best way to handle a situation is explain what you're trying to do.  The Principal will then tell you how that correlates to one of the 8 Traits.  If you're still not sure, then Principal may phrase it along the lines of "It seems like he may lying"  or "he's acting shifty, as though he was hiding something" is a pretty good indicate you should do an Intuition check.
+#### What Trait do I use when I want to do something?
+The best way to handle a situation is explain what your character is trying to do.  The Principal will then tell you how that correlates to one of the 8 Traits.  If you're still not sure, then Principal may phrase it along the lines of "It seems like he may lying"  or "he's acting shifty, as though he was hiding something" is a pretty good indicate you should do an Intuition check.
 
 Here are a few examples of each Trait and when to use them:
 * **Endurance:** Lifting something heavy, afflicted with an ailment, avoid being pushed, resisting hot/cold conditions
